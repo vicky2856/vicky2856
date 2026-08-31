@@ -1,16 +1,32 @@
-## Hi there 👋
+Typing SVG
+Visitor Count
+👋 Hi, I'm Vikram Singh!
+Building systems that scale and APIs that last
 
-<!--
-**vicky2856/vicky2856** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌟 About Me
+🔭 Currently building: Developing an AI-powered behavioral intelligence platform (PersonaShift AI).
+🌱 Learning: Docker and Next.js
+👯 Open to: developer tooling and infrastructure projects.
+⚡ Fun fact: Always Doing Something Unique.
+🛠️ Tech Stack
+Languages:
+Python SQL  Java HTML CSS JavaScript C
 
-Here are some ideas to get you started:
+Frameworks & Libraries:
+FastAPI React Next.js Express.js MongoDb tensorflow
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools & DevOps:
+Docker Linux
+
+Databases:
+PostgreSQL Redis MongoDB Supabase
+
+📊 GitHub Stats
+Vikram Singh's GitHub Stats
+
+GitHub Streak
+
+Top Languages
+
+🤝 Connect With Me
+LinkedIn Portfolio Twitter Email
